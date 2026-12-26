@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="docs/assets/hero.svg" alt="Umrah Market Analytics v2.5" width="100%" />
+
+
 # Umrah Market Analytics (2025–2027)
 
 **Standalone RTL Arabic & English market intelligence dashboard, interactive Package Value Calculator, live SVG seasonal price curve visualizer, Excel CSV exporter & offline-first PWA analyzing the Turkish Umrah travel market.**
