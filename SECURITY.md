@@ -2,14 +2,14 @@
 
 ## Supported Versions
 
-The latest commit on the main branch of **Turkey Umrah Market Research & Price Explorer** receives active security updates.
+The latest commit on the main branch of **Umrah Market Analytics** receives active security updates.
 
 ## Reporting a Vulnerability
 
 Please **do not** disclose security vulnerabilities, exposed credentials, or privacy issues in public GitHub issues.
 
 Instead, report them privately via **GitHub Security Advisories**:
-- https://github.com/hafizbasem/turkey-umrah-market-research-ar/security/advisories/new
+- https://github.com/hafizbasem/umrah-market-analytics/security/advisories/new
 
 Include:
 1. A concise description of the issue and potential impact.

@@ -2,7 +2,7 @@
 
 ## Our Pledge
 
-We as members, contributors, and leaders pledge to make participation in **Turkey Umrah Market Research & Price Explorer** a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
+We as members, contributors, and leaders pledge to make participation in **Umrah Market Analytics** a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
 ## Our Standards
 
@@ -21,7 +21,7 @@ Examples of unacceptable behavior include:
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported through GitHub Security Advisories or by opening a private maintainer report on https://github.com/hafizbasem/turkey-umrah-market-research-ar.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported through GitHub Security Advisories or by opening a private maintainer report on https://github.com/hafizbasem/umrah-market-analytics.
 
 ## Attribution
 

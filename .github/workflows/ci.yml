@@ -1,4 +1,4 @@
-name: CI — JSON & Static Asset Validation
+name: CI — JSON, PWA Manifest & JS Validation
 
 on:
   push:
@@ -16,19 +16,26 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Validate JSON datasets and required files
+      - name: Validate JSON datasets, PWA manifest and required assets
         run: |
           python3 - <<'EOF'
-          import json, pathlib, sys
-          required = ["index.html", "prices.html", "app.js", "prices.js", "styles.css", "prices.css"]
+          import json, pathlib
+          required = [
+              "index.html", "prices.html", "app.js", "prices.js",
+              "styles.css", "prices.css", "analytics-suite.js",
+              "analytics-suite.css", "manifest.webmanifest", "sw.js"
+          ]
           for f in required:
               assert pathlib.Path(f).is_file(), f"Missing required file: {f}"
+          json.loads(pathlib.Path("manifest.webmanifest").read_text(encoding="utf-8"))
           for p in sorted(pathlib.Path("data").glob("*.json")):
               data = json.loads(p.read_text(encoding="utf-8"))
               assert data is not None, f"Empty JSON: {p}"
               print(f"OK: {p} ({p.stat().st_size} bytes)")
           EOF
-      - name: Syntax check JavaScript files
+      - name: Syntax check all JavaScript files
         run: |
           node --check app.js
           node --check prices.js
+          node --check analytics-suite.js
+          node --check sw.js

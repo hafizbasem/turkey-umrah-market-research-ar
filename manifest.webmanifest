@@ -1,0 +1,12 @@
+{
+  "name": "Umrah Market Analytics (2025–2027)",
+  "short_name": "Umrah Analytics",
+  "description": "Standalone RTL Arabic/English market intelligence dashboard, seasonal price curve visualizer, and package value calculator for the Turkish Umrah travel market.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f766e"
+}

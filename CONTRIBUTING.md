@@ -1,6 +1,6 @@
-# Contributing to Turkey Umrah Market Research & Price Explorer
+# Contributing to Umrah Market Analytics
 
-Thank you for your interest in improving **Turkey Umrah Market Research & Price Explorer**! Contributions, bug reports, documentation enhancements, and pull requests are welcome.
+Thank you for your interest in improving **Umrah Market Analytics**! Contributions, bug reports, documentation enhancements, and pull requests are welcome.
 
 ## How to Contribute
 

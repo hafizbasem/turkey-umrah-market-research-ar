@@ -1,65 +1,40 @@
 <div align="center">
 
-# Turkey Umrah Market Research & Price Explorer (2025–2027)
+# Umrah Market Analytics (2025–2027)
 
-**Standalone RTL Arabic market intelligence dashboard & interactive seasonal price calendar analyzing the Turkish Umrah travel market.**
+**Standalone RTL Arabic & English market intelligence dashboard, interactive Package Value Calculator, live SVG seasonal price curve visualizer, Excel CSV exporter & offline-first PWA analyzing the Turkish Umrah travel market.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://hafizbasem.github.io/turkey-umrah-market-research-ar/)
-[![CI Validation](https://github.com/hafizbasem/turkey-umrah-market-research-ar/actions/workflows/ci.yml/badge.svg)](https://github.com/hafizbasem/turkey-umrah-market-research-ar/actions/workflows/ci.yml)
-[![Zero Dependencies](https://img.shields.io/badge/Stack-Vanilla_JS_%2B_JSON-F59E0B?style=for-the-badge&logo=javascript&logoColor=black)](#project-structure)
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-0D9488?style=for-the-badge&logo=githubpages&logoColor=white)](https://hafizbasem.github.io/umrah-market-analytics/)
+[![CI Validation](https://github.com/hafizbasem/umrah-market-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/hafizbasem/umrah-market-analytics/actions/workflows/ci.yml)
+[![Offline PWA](https://img.shields.io/badge/Mode-Offline_PWA-38BDF8?style=for-the-badge&logo=pwa&logoColor=black)](#features)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
 </div>
 
 ---
 
-## Overview
+## Features (v2.0 Upgrade)
 
-**مرصد أبحاث سوق العمرة التركي (2025–2027)** is an independent, zero-dependency Arabic (`dir="rtl"`) web dashboard presenting structured research, competitive segmentation, and a seasonal price calendar for the Turkish Umrah travel market.
-
-### Key Features
-
-- **Market Research Dashboard ([`index.html`](index.html)):** Interactive exploration of market trends, seasonal demand cycles, package structures, and structured research findings loaded from `data/research-data.json`.
-- **Interactive Price Calendar ([`prices.html`](prices.html)):** Multi-month pricing benchmarks and tier comparisons backed by `data/market-prices-calendar.json`.
-- **Mobile-First RTL Typography:** Crafted with `Cairo` and `IBM Plex Sans Arabic` for high readability across mobile and desktop screens.
-- **Zero Build Step:** Pure HTML5, CSS3, and modular JavaScript — ready for instant static hosting on GitHub Pages, Cloudflare Pages, or Vercel.
+| Module | Capability |
+| :--- | :--- |
+| **Market Research Dashboard (`index.html`)** | Interactive exploration of competitive segments, demand cycles, and structured Turkish Umrah market findings (`data/research-data.json`) |
+| **Seasonal Price Calendar (`prices.html`)** | Multi-month benchmark pricing & tier explorer backed by `data/market-prices-calendar.json` |
+| **Package Value & Price-per-Night Calculator (`analytics-suite.js`)** | Compare duration (`5–30` nights), tier (`Economy / Comfort / Luxury`), room occupancy (`Quad / Triple / Double`), seasonal multiplier, and `USD / SAR / TRY` currency conversion |
+| **Live SVG Seasonal Price Visualizer** | Dynamic dark-mode bar chart computed directly from the market price dataset |
+| **One-Click Excel UTF-8 CSV Export & Dark Mode** | Export structured market price benchmarks with UTF-8 BOM + instant Dark Mode & `AR / EN` UI controls |
+| **Offline-First PWA (`manifest.webmanifest` + `sw.js`)** | Installable on mobile & desktop with Network-First Service Worker caching |
 
 ---
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/hafizbasem/turkey-umrah-market-research-ar.git
-cd turkey-umrah-market-research-ar
-
-# Serve locally
+git clone https://github.com/hafizbasem/umrah-market-analytics.git
+cd umrah-market-analytics
 python -m http.server 8080
 ```
 
-Open `http://localhost:8080/` for the research dashboard or `http://localhost:8080/prices.html` for the seasonal price calendar.
-
----
-
-## Project Structure
-
-```text
-turkey-umrah-market-research-ar/
-├── index.html                        # Primary Arabic market research dashboard
-├── prices.html                       # Interactive seasonal price calendar
-├── app.js & styles.css               # Dashboard controller & RTL design system
-├── prices.js & prices.css            # Price explorer logic & styling
-├── data/
-│   ├── research-data.json            # Structured market research dataset
-│   └── market-prices-calendar.json   # Seasonal pricing benchmark dataset
-└── .github/workflows/ci.yml          # Automated JSON & static asset integrity check
-```
-
----
-
-## Contributing & Security
-
-- Please review [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before opening a pull request.
-- Report any concerns privately via [SECURITY.md](SECURITY.md).
+Open `http://localhost:8080/` or visit the live site: https://hafizbasem.github.io/umrah-market-analytics/
 
 ## License
 
